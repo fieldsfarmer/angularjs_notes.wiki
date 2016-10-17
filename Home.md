@@ -5,6 +5,14 @@
 - example: ng-app, ng-model, ng-bind, etc
 - [a simple example](./simple_example)
 
+## module
+- AngularJS modules define AngularJS applications
+
+## controller
+- AngularJS controllers control applications
+
+## service
+- $http, $timeout, $interval
 
 
 
